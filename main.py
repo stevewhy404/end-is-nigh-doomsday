@@ -11,7 +11,7 @@ of numbers and rounds the Earth down to zero.
 import os
 
 ENTRY = (
-    "March 14, 2031: mathematicians calculate pi to its last digit, "
+    "March 14, 2031: mathematicians find pi's last digit, "
     "so the universe runs out of numbers and rounds the Earth down to zero."
 )
 
